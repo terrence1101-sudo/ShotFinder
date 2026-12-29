@@ -1,0 +1,17 @@
+# Build outputs, downloaded models, generated test fixtures, and all local libraries
+Build/
+Vendor/*
+!Vendor/SHA256SUMS
+dist/
+.DS_Store
+*.xcuserstate
+*.xcuserdata
+*.app/
+*.zip
+*.log
+*.aiff
+*.onnx
+*.dylib
+Library.json
+Index.plist
+.env*

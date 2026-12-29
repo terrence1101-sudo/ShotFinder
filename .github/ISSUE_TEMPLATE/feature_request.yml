@@ -1,0 +1,18 @@
+name: 改进建议
+description: 描述找片时遇到的具体困难和希望改进的行为
+title: "[建议] "
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: 想解决什么问题
+      description: 请用不涉及个人素材的例子，描述你希望找到什么画面。
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 期望的操作和结果
+      description: 说明怎样判断这项改进有效。
+    validations:
+      required: true

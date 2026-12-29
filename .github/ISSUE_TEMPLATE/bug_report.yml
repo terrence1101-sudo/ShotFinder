@@ -1,0 +1,33 @@
+name: 问题报告
+description: 报告切镜、语音、画面搜索、导入或播放问题
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: "这里是公开页面。请先隐去姓名、个人路径、日志中的凭据和私人影片内容。"
+  - type: input
+    id: environment
+    attributes:
+      label: 软件版本、macOS 版本和芯片
+      placeholder: "例如 ShotFinder 1.0.0，macOS 版本，Apple M 系列"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 优先用内置示例。说明输入的关键词、筛选模式、时间点和操作顺序。
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 预期和实际结果
+      description: 例如期望第 4 个镜头，实际跳到第 3 个镜头。
+    validations:
+      required: true
+  - type: input
+    id: media
+    attributes:
+      label: 视频规格（可选）
+      description: 只填写编码、帧率、分辨率、时长和字幕格式，不要填写本机路径。
