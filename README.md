@@ -1,14 +1,14 @@
 # 镜头找片 · ShotFinder
 
-**在 Mac 上，从一句话或一张截图回到原片。** 拖入视频或文件夹，自动检测切镜、提取预览、读取字幕和转写人声。用中文描述画面，或输入记得的几句台词，双击结果即可从对应时间播放。
+**[下载 Mac 版 1.0.0 · 867 MB](https://github.com/terrence1101-sudo/ShotFinder/releases/download/v1.0.0/ShotFinder-1.0.0-Mac-arm64.zip)**　·　[安装与校验](https://github.com/terrence1101-sudo/ShotFinder/releases/tag/v1.0.0)　·　[一分钟试用](#一分钟试用)　·　[反馈体验](https://github.com/terrence1101-sudo/ShotFinder/issues/1)　·　[English](README.en.md)
 
-<p align="center">
-  <img alt="大桥" width="31%" src="Assets/Covers/0.jpg">
-  <img alt="湖边雪山" width="31%" src="Assets/Covers/1.jpg">
-  <img alt="热气球" width="31%" src="Assets/Covers/2.jpg">
-</p>
+**只记得一句台词，或者一只在水里游的海龟？** 在 Mac 上输入画面描述、台词或画面里的字，也可以拖入一张截图。镜头找片会在本地搜索视频，双击结果就能从命中处播放。
 
-**欢迎一起完善这款软件。** 可以用内置的 24 秒示例片复现问题，提交 [Issue](https://github.com/terrence1101-sudo/ShotFinder/issues/new/choose)，或阅读 [贡献指南](CONTRIBUTING.md) 后发起 Pull Request。请勿上传私人原片、完整路径和本机索引。
+[![镜头找片的旅行示例，六个镜头按时间排列，选中第 4 镜海龟](Docs/demo.png)](#一分钟试用)
+
+**Apple 芯片 · macOS 14 及以上 · 简体中文界面**。下载 ZIP，解压后把「镜头找片.app」拖入「应用程序」。包内含模型和 24 秒示例，离线可用，无需账号。暂时不想安装，可以先看[旅行示例片](Assets/旅行片段.mp4)和[示例字幕](Assets/旅行片段.srt)。
+
+> 此版本为本地临时签名，尚无 Apple Developer ID 签名和公证，macOS 可能拦截下载版。请保留系统安全设置，可查阅 [Apple 安全说明](https://support.apple.com/zh-cn/102445)或审阅后[从源码构建](#从源码构建)。
 
 ## 一分钟试用
 
@@ -23,6 +23,8 @@
 | 想找同类构图 | 在预览下方点「找相似镜头」 | 在全部视频中查找，排除当前镜头 |
 
 示例字幕用于演示文字定位，片内没有配音。扩展测试会在本机生成独立的无字幕中文语音片和加噪片。
+
+**愿意帮忙试一次？** 在 [#1](https://github.com/terrence1101-sudo/ShotFinder/issues/1) 留下你试的关键词、预期位置和实际结果。如果发现可复现的问题，可以[提交报告](https://github.com/terrence1101-sudo/ShotFinder/issues/new/choose)。请勿上传私人原片、完整路径或本机索引。
 
 ## 从源码构建
 
@@ -70,3 +72,10 @@ bash Tools/test.sh --extended
 ### 源码使用说明
 
 本仓库公开供查看、讨论，以及通过 GitHub 提交针对本项目的改进建议和 PR。项目原创代码暂未另行授予独立复用、分发或商业使用许可。第三方组件和素材遵循各自的条款。
+
+---
+
+**同一作者的其他项目**
+
+- [交接台](https://github.com/terrence1101-sudo/RelayShelf#第一次使用)对照两版项目记录，找出待决定的事。
+- [经纬纪元](https://github.com/terrence1101-sudo/meridian-epoch-community/blob/main/play/CHN-build.md)让你在浏览器里挑战五季筑城。
