@@ -1,12 +1,12 @@
 # 镜头找片 · ShotFinder
 
-**[下载 Mac 版 1.0.0 · 867 MB](https://github.com/terrence1101-sudo/ShotFinder/releases/download/v1.0.0/ShotFinder-1.0.0-Mac-arm64.zip)**　·　[安装与校验](https://github.com/terrence1101-sudo/ShotFinder/releases/tag/v1.0.0)　·　[一分钟试用](#一分钟试用)　·　[反馈体验](https://github.com/terrence1101-sudo/ShotFinder/issues/1)　·　[English](README.en.md)
+**[下载 Mac 版 1.0.0 · 867 MB](https://github.com/terrence1101-sudo/ShotFinder/releases/download/v1.0.0/ShotFinder-1.0.0-Mac-arm64.zip)**　·　[安装与校验](https://github.com/terrence1101-sudo/ShotFinder/releases/tag/v1.0.0)　·　[一分钟试用](#一分钟试用)　·　[反馈体验](https://github.com/terrence1101-sudo/ShotFinder/issues/1)　·　[English](https://github.com/terrence1101-sudo/ShotFinder/blob/main/README.en.md)
 
 **只记得一句台词，或者一只在水里游的海龟？** 在 Mac 上输入画面描述、台词或画面里的字，也可以拖入一张截图。镜头找片会在本地搜索视频，双击结果就能从命中处播放。
 
-[![镜头找片的旅行示例，六个镜头按时间排列，选中第 4 镜海龟](Docs/demo.png)](#一分钟试用)
+[![镜头找片的旅行示例，六个镜头按时间排列，选中第 4 镜海龟](https://raw.githubusercontent.com/terrence1101-sudo/ShotFinder/main/Docs/demo.png)](#一分钟试用)
 
-**Apple 芯片 · macOS 14 及以上 · 简体中文界面**。下载 ZIP，解压后把「镜头找片.app」拖入「应用程序」。包内含模型和 24 秒示例，离线可用，无需账号。暂时不想安装，可以先看[旅行示例片](Assets/旅行片段.mp4)和[示例字幕](Assets/旅行片段.srt)。
+**Apple 芯片 · macOS 14 及以上 · 简体中文界面**。下载 ZIP，解压后把「镜头找片.app」拖入「应用程序」。包内含模型和 24 秒示例，离线可用，无需账号。暂时不想安装，可以先看[旅行示例片](https://github.com/terrence1101-sudo/ShotFinder/blob/main/Assets/%E6%97%85%E8%A1%8C%E7%89%87%E6%AE%B5.mp4)和[示例字幕](https://github.com/terrence1101-sudo/ShotFinder/blob/main/Assets/%E6%97%85%E8%A1%8C%E7%89%87%E6%AE%B5.srt)。
 
 > 此版本为本地临时签名，尚无 Apple Developer ID 签名和公证，macOS 可能拦截下载版。请保留系统安全设置，可查阅 [Apple 安全说明](https://support.apple.com/zh-cn/102445)或审阅后[从源码构建](#从源码构建)。
 
@@ -19,7 +19,7 @@
 | 只记得画面 | 画面 · 输入「水里的海龟」 | 第四个镜头，取样点约在 14 秒 |
 | 记得一句对白 | 台词 · 输入「等我回家」 | 第五个镜头，字幕起点 16.650 秒 |
 | 只记得招牌 | 屏幕文字 · 输入 `GOLDEN GATE` | 第一个镜头 |
-| 手里有一张图 | 拖入 [测试图](Assets/Covers/3.jpg)，或按 ⇧⌘I | 回到海龟画面 |
+| 手里有一张图 | 拖入 [测试图](https://github.com/terrence1101-sudo/ShotFinder/blob/main/Assets/Covers/3.jpg)，或按 ⇧⌘I | 回到海龟画面 |
 | 想找同类构图 | 在预览下方点「找相似镜头」 | 在全部视频中查找，排除当前镜头 |
 
 示例字幕用于演示文字定位，片内没有配音。扩展测试会在本机生成独立的无字幕中文语音片和加噪片。
@@ -38,7 +38,7 @@ bash Tools/build.sh
 open "Build/镜头找片.app"
 ```
 
-首次构建从 GitHub、Hugging Face 下载约 1 GB 的固定版本依赖。请先查看 [模型和素材来源](Docs/NOTICES.md)。脚本会核对每个文件的 SHA-256。中断后可再次运行，已核对的文件会复用。若发现已有文件与清单不符，脚本会停止并提示。
+首次构建从 GitHub、Hugging Face 下载约 1 GB 的固定版本依赖。请先查看 [模型和素材来源](https://github.com/terrence1101-sudo/ShotFinder/blob/main/Docs/NOTICES.md)。脚本会核对每个文件的 SHA-256。中断后可再次运行，已核对的文件会复用。若发现已有文件与清单不符，脚本会停止并提示。
 
 构建产物包含所需模型和运行库。可以把整个应用复制到「应用程序」。本机构建使用临时签名，未经过 Apple 公证。构建不需要管理员权限、Python、云端密钥或收费接口。FFmpeg 只用于可选的扩展测试和重制示例片。
 
@@ -67,7 +67,7 @@ bash Tools/test.sh
 bash Tools/test.sh --extended
 ```
 
-[贡献指南](CONTRIBUTING.md) 包含各模块入口、测试数据和优先改进方向。[第三方声明](Docs/NOTICES.md) 列出模型、运行库和示例照片的来源。
+[贡献指南](https://github.com/terrence1101-sudo/ShotFinder/blob/main/CONTRIBUTING.md) 包含各模块入口、测试数据和优先改进方向。[第三方声明](https://github.com/terrence1101-sudo/ShotFinder/blob/main/Docs/NOTICES.md) 列出模型、运行库和示例照片的来源。
 
 ### 源码使用说明
 
